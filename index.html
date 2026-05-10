@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>For Someone Special ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:
+    radial-gradient(circle,#ff4d8d22 10%,transparent 11%),
+    radial-gradient(circle,#7f5af022 10%,transparent 11%);
+    background-size:80px 80px;
+    animation:bgMove 20s linear infinite;
+    z-index:-1;
+}
+
+@keyframes bgMove{
+    from{
+        transform:translate(0,0);
+    }
+    to{
+        transform:translate(-80px,-80px);
+    }
+}
+
+/* Navbar */
+
+nav{
+    position:fixed;
+    width:100%;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    backdrop-filter:blur(10px);
+    background:rgba(0,0,0,0.2);
+    z-index:1000;
+}
+
+nav h1{
+    color:#ff4d8d;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff4d8d;
+}
+
+/* Sections */
+
+section{
+    min-height:100vh;
+    padding:120px 10%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+/* Hero */
+
+.hero h2{
+    font-size:4rem;
+    margin-bottom:20px;
+    background:linear-gradient(to right,#ff4d8d,#7f5af0);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    max-width:700px;
+    line-height:1.8;
+    font-size:1.2rem;
+    color:#ddd;
+}
+
+.btn{
+    margin-top:40px;
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(to right,#ff4d8d,#7f5af0);
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:.3s;
+    text-decoration:none;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #ff4d8d88;
+}
+
+/* Glass Card */
+
+.card{
+    width:100%;
+    max-width:800px;
+    margin:20px 0;
+    padding:40px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(255,77,141,.2);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#ff4d8d;
+}
+
+/* Qualities Grid */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    width:100%;
+    margin-top:40px;
+}
+
+.small-card{
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    transition:.4s;
+}
+
+.small-card:hover{
+    transform:rotate(-2deg) scale(1.05);
+    box-shadow:0 0 20px rgba(127,90,240,.3);
+}
+
+/* Proposal */
+
+.proposal h2{
+    font-size:3rem;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.yes-btn,
+.time-btn{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    font-size:1rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.yes-btn{
+    background:#ff4d8d;
+    color:white;
+}
+
+.time-btn{
+    background:#222;
+    color:white;
+    border:1px solid #555;
+}
+
+.yes-btn:hover,
+.time-btn:hover{
+    transform:scale(1.08);
+}
+
+/* Final Message */
+
+.final-message{
+    display:none;
+    font-size:2rem;
+    margin-top:40px;
+    color:#ff4d8d;
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Floating Hearts */
+
+.heart{
+    position:fixed;
+    font-size:20px;
+    animation:floatUp linear forwards;
+    z-index:9999;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0) scale(1);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-100vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h2{
+    font-size:2.5rem;
+}
+
+.proposal h2{
+    font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+    <h1>❤️</h1>
+
+    <div>
+        <a href="#story">Story</a>
+        <a href="#qualities">About You</a>
+        <a href="#proposal">Proposal</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <h2>Hey [Her Name]</h2>
+
+    <p>
+        I made this little website for someone really special.
+        Someone who unknowingly became my favorite thought every day.
+    </p>
+
+    <a href="#story" class="btn">Start the Story</a>
+
+</section>
+
+<!-- Story -->
+
+<section id="story">
+
+    <div class="card">
+        <h3>How It Started ✨</h3>
+
+        <p>
+            I still remember the first time I saw you.
+            I didn’t know then that one person could stay in my mind this much.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>The Little Things 🌸</h3>
+
+        <p>
+            Your smile, your vibe, your energy...
+            somehow everything about you feels special to me.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>What I Realized ❤️</h3>
+
+        <p>
+            Some people become important slowly...
+            and then suddenly you can’t imagine your day without thinking about them.
+        </p>
+    </div>
+
+</section>
+
+<!-- Qualities -->
+
+<section id="qualities">
+
+    <h2 style="margin-bottom:30px;">Things I Like About You 💖</h2>
+
+    <div class="grid">
+
+        <div class="small-card">
+            <h3>Your Smile 😊</h3>
+            <p>It honestly makes everything better.</p>
+        </div>
+
+        <div class="small-card">
+            <h3>Your Personality ✨</h3>
+            <p>You’re different in the best way possible.</p>
+        </div>
+
+        <div class="small-card">
+            <h3>Your Voice 🎧</h3>
+            <p>Probably my favorite notification.</p>
+        </div>
+
+        <div class="small-card">
+            <h3>Your Presence 🌙</h3>
+            <p>You make ordinary moments feel special.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Proposal -->
+
+<section class="proposal" id="proposal">
+
+    <h2>
+        Would You Like To Be Part Of My Story? ❤️
+    </h2>
+
+    <div class="buttons">
+
+        <button class="yes-btn" onclick="showLove()">
+            Yes 💖
+        </button>
+
+        <button class="time-btn">
+            Need Time 🌸
+        </button>
+
+    </div>
+
+    <div class="final-message" id="finalMessage">
+        You just made me the happiest person alive ❤️
+    </div>
+
+</section>
+
+<script>
+
+/* Final Message */
+
+function showLove(){
+
+    document.getElementById("finalMessage").style.display = "block";
+
+    createHearts();
+
+}
+
+/* Floating Hearts Animation */
+
+function createHearts(){
+
+    for(let i=0;i<40;i++){
+
+        let heart = document.createElement("div");
+
+        heart.classList.add("heart");
+
+        heart.innerHTML = "❤️";
+
+        heart.style.left = Math.random() * 100 + "vw";
+
+        heart.style.animationDuration =
+        (Math.random() * 3 + 2) + "s";
+
+        heart.style.fontSize =
+        (Math.random() * 20 + 15) + "px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },5000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
